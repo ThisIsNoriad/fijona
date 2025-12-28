@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Imagen central</title>
+
+<style>
+    body{
+        margin:0;
+        height:100vh;
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        background:#000;
+        overflow:hidden;
+    }
+
+    .marco{
+        padding:20px;
+        border:5px solid white;
+        background:black;
+        box-shadow:
+            0 0 25px rgba(255,255,255,0.4),
+            0 0 60px rgba(255,255,255,0.2);
+        animation: entrada 1.2s ease-out, flotar 4s ease-in-out infinite;
+    }
+
+    .marco img{
+        width:70vw;
+        max-width:700px;
+        height:auto;
+        display:block;
+    }
+
+    @keyframes entrada{
+        from{
+            opacity:0;
+            transform:scale(0.8);
+        }
+        to{
+            opacity:1;
+            transform:scale(1);
+        }
+    }
+
+    @keyframes flotar{
+        0%,100%{
+            transform:translateY(0);
+        }
+        50%{
+            transform:translateY(-10px);
+        }
+    }
+</style>
+</head>
+
+<body>
+    <div class="marco">
+        <img src="imagen.jpeg" alt="imagen">
+    </div>
+</body>
+</html>
